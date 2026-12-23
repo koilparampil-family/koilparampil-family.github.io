@@ -1,15 +1,9 @@
 # Contact Us
 
-Yujin Pasil. K.V.
-
-Koil Parampil
-
+Yujin Boby
+Koilparampil
 Arthunkal P.O.
-
 Alappuzha - 688530
-
-Phone: 0478 257 3334
-
 Kerala, India
 
-Email: vkoil@hostonnet.com, yp@bizhat.com
+Email: serverok.in@gmail.com
